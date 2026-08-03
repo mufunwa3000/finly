@@ -1,4 +1,4 @@
-# 💰 Finly
+# Finly
 
 **Finly** is an AI-powered personal finance web application that helps users better understand their spending by transforming bank statements into structured financial data and enabling natural-language queries over their transactions.
 
@@ -10,7 +10,7 @@ Finly is being developed as a **solo full-stack portfolio project** using HTML, 
 
 ---
 
-# 🚧 Project Status
+# Project Status
 
 **Current Stage:** Frontend Development
 
@@ -20,7 +20,7 @@ Backend development, database integration, authentication, file processing, and 
 
 ---
 
-# 📖 Overview
+# Overview
 
 Managing personal finances through traditional bank statements can be frustrating. Statements often contain inconsistent formatting, abbreviated merchant names, and large volumes of transactions that are difficult to search and understand.
 
@@ -30,9 +30,9 @@ Rather than requiring users to manually filter spreadsheets or understand SQL, F
 
 ---
 
-# ✨ Planned Features
+#  Planned Features
 
-## 👤 User Accounts
+##  User Accounts
 
 - Secure user registration
 - Secure login
@@ -41,7 +41,7 @@ Rather than requiring users to manually filter spreadsheets or understand SQL, F
 
 ---
 
-## 📄 Statement Upload
+## Statement Upload
 
 - Upload PDF bank statements
 - Upload CSV bank statements
@@ -50,7 +50,7 @@ Rather than requiring users to manually filter spreadsheets or understand SQL, F
 
 ---
 
-## 🤖 AI Transaction Extraction
+## AI Transaction Extraction
 
 - Extract transactions from uploaded statements
 - Merchant name normalization
@@ -60,7 +60,7 @@ Rather than requiring users to manually filter spreadsheets or understand SQL, F
 
 ---
 
-## 📊 Dashboard
+## Dashboard
 
 Users will be able to view:
 
@@ -72,7 +72,7 @@ Users will be able to view:
 
 ---
 
-## 💬 AI Financial Assistant
+## AI Financial Assistant
 
 Users will be able to ask questions such as:
 
@@ -85,7 +85,7 @@ The AI will translate natural-language questions into secure SQL queries that re
 
 ---
 
-# 🛠️ Technology Stack
+# Technology Stack
 
 ## Frontend
 
@@ -104,7 +104,7 @@ The AI will translate natural-language questions into secure SQL queries that re
 
 ---
 
-# 🔐 Security
+# Security
 
 Finly is being designed with security as a core principle.
 
@@ -151,7 +151,7 @@ These features are intentionally **out of scope for Version 1** to ensure the co
 
 ---
 
-# 👨‍💻 Author
+# Author
 
 **Mufunwa Mbulaheni**
 
