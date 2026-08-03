@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="css/homepage.css">
+        
+        <title>Finly - Dashboard</title>
+    </head>
+    <body>
+
+        <aside class="sidebar collapsed">
+            <!--MENU SECTION-->
+            <button class="menu-btn" onclick="toggleSidebar()">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+            <nav class="nav-section">
+                <a href="homepage.html">
+                    <span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
+                <a href="accounts.html">
+                    <span class="material-symbols-outlined">credit_card</span><span>Accounts</span></a>
+                <a href="uploads.html">
+                    <span class="material-symbols-outlined">upload</span><span>Uploads</span></a>
+                <a href="analytics.html">
+                    <span class="material-symbols-outlined">analytics</span><span>Analytics</span></a>
+                <a href="logout.html">
+                    <span class="material-symbols-outlined">logout</span><span>Logout</span></a>
+            </nav>
+        </aside>
+        <div class="main-content">
+            <header>
+                    <!--WELCOME MESSAGE-->
+                <h1>Welcome User! Let's see where your money is going.</h1>
+                <h2 id="ask-finly">Ask Finly</h2>
+            </header>
+
+            <main>
+                <!-- EMPTY STATE: shown when the user has no accounts yet 
+                <section id="empty-state">
+                    <h2>Let's get you set up</h2>
+                    <p>Before you can upload a statement, you'll need to add an account (like "Checking" or "Credit Card") so Finly knows where your transactions belong.</p>
+                    <a href="accounts.html">Add your first account</a>
+                </section>
+                -->
+                <!-- CHAT PREVIEW: visible but inactive until there's data -->
+                <div class="attach-area">
+                    <button class="attach-btn">
+                        <span class="material-symbols-outlined">attachment</span>
+                    </button>
+
+                    <input
+                        type="text"
+                        id="attach"
+                        placeholder="Upload a statement to start asking questions">
+                </div>
+            </main>
+            <footer>
+                <p>&copy; 2026 Finly</p>
+            </footer>
+        </div>
+        <script>
+            function toggleSidebar() {
+                document
+                    .querySelector(".sidebar")
+                    .classList
+                    .toggle("collapsed");
+            }
+        </script>
+    </body>
+</html>

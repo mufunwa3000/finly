@@ -1,0 +1,145 @@
+/* Sidebar */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    height: 100vh;
+    width: 250px;
+
+    background: #FA8112;
+    backdrop-filter: blur(20px);
+
+    border-right: 1px solid rgba(255,255,255,0.15);
+    color: #222222;
+    overflow: hidden;
+    transition: width 0.3s ease;
+}
+
+.sidebar.collapsed{
+    width: 70px;
+}
+
+.menu-btn{
+    width: 100%;
+    border: none;
+    background: none;
+    color: #222222;
+    font-size: 24px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.sidebar nav{
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav a{
+    color: #222222;
+    text-decoration: none;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    white-space: nowrap; 
+    transition: background 0.3s;
+}
+
+.sidebar nav a:hover{
+    background: rgba(255,255,255,0.15);
+}
+
+.sidebar nav a .material-symbols-outlined{
+    min-width: 24px;
+    font-size: 20px;
+}
+
+/* Hide labels when collapsed */
+.sidebar.collapsed nav a span:not(.material-symbols-outlined){
+    display: none;
+}
+
+body{
+    margin:0;
+    font-family:Arimo,sans-serif;
+    display:flex;
+    justify-content: center;
+    background-color: #F5E7C6;
+    color:#222222;
+}
+
+#your-accounts{
+    display: flex;
+    justify-content: center;
+}
+/*ADD ACCOUNTS HEADER WITH ICON*/
+.add-card-area{
+    display: flex;
+    align-items: center;   
+    gap: 8px;
+}
+
+.add-card-area h2{
+    margin: 0;
+    font-size: 20px;
+    line-height: 1;
+}
+
+/*FORM SECTION*/
+#add-account form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin-top: 20px;
+    background: rgba(255,255,255,0.4);
+    padding: 16px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+#add-account label{
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+#add-account input{
+    padding: 10px 12px;
+    border: 1px solid rgba(0,0,0,0.2);
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+#add-account input:focus{
+    border-color: #FA8112;
+    box-shadow: 0 0 0 2px rgba(250,129,18,0.2);
+}
+
+#add-account button{
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #FA8112;
+    color: #222;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#add-account button:hover{
+    opacity: 0.9;
+    color: #F5E7C6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 rgba(0,0,0,0.1);
+    background: #ff9f44;
+}
+
+#add-account button:active{
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+}

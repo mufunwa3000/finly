@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="css/accounts.css">
+        <title>Finly - Accounts</title>
+    </head>
+    <body>
+        <aside class="sidebar collapsed">
+            <!--MENU SECTION-->
+           <button class="menu-btn" onclick="toggleSidebar()">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+            <nav class="nav-section">
+                <a href="homepage.html">
+                    <span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
+                <a href="accounts.html">
+                    <span class="material-symbols-outlined">credit_card</span><span>Accounts</span></a>
+                <a href="uploads.html">
+                    <span class="material-symbols-outlined">upload</span><span>Uploads</span></a>
+                <a href="analytics.html">
+                    <span class="material-symbols-outlined">analytics</span><span>Analytics</span></a>
+                <a href="signIn.html">
+                    <span class="material-symbols-outlined">logout</span><span>Logout</span></a>
+            </nav>
+        </aside>
+        <div class="main-content">
+
+        <main>
+            <h1 id="your-accounts">Your Accounts</h1>
+            <!-- ADD ACCOUNT FORM -->
+            <section id="add-account">
+                <div class="add-card-area">
+                    <span class="material-symbols-outlined">add_card</span>
+                    <h2>Add an account</h2>
+                </div>
+                <form action="accounts.php" method="post">
+
+                    <label for="account_name">Account name:</label>
+                    <input type="text" id="account_name" name="account_name" placeholder="e.g. Checking" required>
+
+                    <label for="institution">Bank / institution (optional):</label>
+                    <input type="text" id="institution" name="institution" placeholder="e.g. FNB">
+
+                    <button type="submit">Add account</button>
+                </form>
+            </section>
+
+            <!-- ACCOUNT LIST -->
+            <section id="account-list">
+                <h2>Your accounts</h2>
+
+                <!-- EMPTY STATE: shown when no accounts exist yet -->
+                <p id="no-accounts-message">You haven't added any accounts yet. Add one above to get started.</p>
+
+                <!-- Once accounts exist, each one would render as something like this (static placeholder for now): -->
+                <!--
+                <div class="account-card">
+                    <p class="account-name">Checking</p>
+                    <p class="account-institution">FNB</p>
+                    <a href="#">Remove</a>
+                </div>
+                -->
+            </section>
+        </main>
+          <footer>
+            <p>&copy; 2026 Finly</p>
+        </footer>
+        </div>
+
+        <script>
+            function toggleSidebar() {
+                document
+                    .querySelector(".sidebar")
+                    .classList
+                    .toggle("collapsed");
+            }
+        </script>        
+    </body>
+</html>

@@ -1,0 +1,164 @@
+body{
+    margin:0;
+    font-family:Arimo,sans-serif;
+    display:flex;
+    justify-content: center;
+    background-color: #F5E7C6;
+    color:#222222;
+}
+
+/* Sidebar */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    height: 100vh;
+    width: 250px;
+
+    background: #FA8112;
+    backdrop-filter: blur(20px);
+
+    border-right: 1px solid rgba(255,255,255,0.15);
+    color: #222222;
+    overflow: hidden;
+    transition: width 0.3s ease;
+}
+
+.sidebar.collapsed{
+    width: 70px;
+}
+
+.menu-btn{
+    width: 100%;
+    border: none;
+    background: none;
+    color: #222222;
+    font-size: 24px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.sidebar nav{
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav a{
+    color: #222222;
+    text-decoration: none;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    white-space: nowrap; /* stops the label text from wrapping while collapsing */
+    transition: background 0.3s;
+}
+
+.sidebar nav a:hover{
+    background: rgba(255,255,255,0.15);
+}
+
+.sidebar nav a .material-symbols-outlined{
+    min-width: 24px;
+    font-size: 20px;
+}
+
+/* Hide labels when collapsed */
+.sidebar.collapsed nav a span:not(.material-symbols-outlined){
+    display: none;
+}
+
+.sidebar:not(.collapsed) ~ .main-content{
+    margin-left: 250px;
+}
+/*MAIN AREA*/
+.main-content{
+    margin-left: 70px;
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: flex-start;  /* 🔥 IMPORTANT */
+    align-items: center;
+
+    text-align: center;
+
+    padding-top: 40px;
+}
+
+#upload-section{
+    width: 90%;
+    max-width: 800px;
+    height: 300px;
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(12px);
+    padding: 32px;
+    border-radius: 12px;
+    border: 1px solid rgba(0,0,0,0.08);
+    text-align: left;
+}
+#upload-section form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+#upload-section label{
+    font-size: 14px;
+    margin-top: 6px;
+}
+
+#upload-section select,
+#upload-section input[type="file"]{
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.2);
+    font-size: 14px;
+    background: white;
+    cursor: pointer;
+}
+
+#upload-section button{
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: none;
+    border-radius: 6px;
+    background: #FA8112;
+    color: #222;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    box-shadow: 0 3px 0 rgba(0,0,0,0.2);
+}
+#upload-section select,#upload-section input[type="file"]:focus{
+    border-color: #FA8112;
+    box-shadow: 0 0 0 2px rgba(250,129,18,0.2);
+}
+#upload-section button:hover{
+    opacity: 0.9;
+    color: #F5E7C6;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 0 rgba(0,0,0,0.1);
+    background: #ff9f44;
+}
+
+#upload-section button:active{
+    transform: translateY(1px);
+    box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+}
+#page-title{
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+main p{
+    margin: 8px 0 20px;
+    opacity: 0.8;
+}

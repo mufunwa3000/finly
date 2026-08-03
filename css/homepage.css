@@ -1,0 +1,138 @@
+body{
+    margin:0;
+    font-family:Arimo,sans-serif;
+    display:flex;
+    justify-content: center;
+    background-color: #F5E7C6;
+    color:#222222;
+}
+
+/* Sidebar */
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+
+    height: 100vh;
+    width: 250px;
+
+    background: #FA8112;
+    backdrop-filter: blur(20px);
+
+    border-right: 1px solid rgba(255,255,255,0.15);
+    color: #222222;
+    overflow: hidden;
+    transition: width 0.3s ease;
+}
+
+.sidebar.collapsed{
+    width: 70px;
+}
+
+.menu-btn{
+    width: 100%;
+    border: none;
+    background: none;
+    color: #222222;
+    font-size: 24px;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.sidebar nav{
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav a{
+    color: #222222;
+    text-decoration: none;
+    padding: 18px 22px;
+
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    white-space: nowrap; /* stops the label text from wrapping while collapsing */
+    transition: background 0.3s;
+}
+
+.sidebar nav a:hover{
+    background: rgba(255,255,255,0.15);
+}
+
+.sidebar nav a .material-symbols-outlined{
+    min-width: 24px;
+    font-size: 20px;
+}
+
+/* Hide labels when collapsed */
+.sidebar.collapsed nav a span:not(.material-symbols-outlined){
+    display: none;
+}
+
+/* Content area */
+.main-content{
+    flex: 1;
+    margin-left: 70px; /* matches collapsed sidebar width by default */
+    padding: 30px;
+    transition: margin-left 0.3s ease;
+  
+}
+
+.sidebar:not(.collapsed) ~ .main-content{
+    margin-left: 250px;
+}
+/*MAIN AREA*/
+.main-content{
+    margin-left:70px;
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center; /* vertical centering */
+    align-items:center;     /* horizontal centering */
+
+    text-align:center;
+}
+main{
+    width:100%;
+    display:flex;
+    justify-content:center;
+}
+#ask-finly{
+    display: flex;
+    justify-content: center;
+}
+.attach-area{
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+}
+
+#attach{
+    width: 100%;
+    padding: 15px 15px 15px 55px; /* space for icon */
+    border-radius: 30px;
+    border: none;
+    box-sizing: border-box;
+}
+
+.attach-btn{
+    position: absolute;
+
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    border: none;
+    background: none;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

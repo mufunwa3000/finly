@@ -1,0 +1,18 @@
+body{
+    background-color: #F5E7C6;
+    font-family: 'Arimo', sans-serif;
+    color: #222222;
+}
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+
+    background-color: #fa8212a6;
+    color: white;
+
+    backdrop-filter: blur(10px);
+
+    transition: all 0.3s ease;
+}

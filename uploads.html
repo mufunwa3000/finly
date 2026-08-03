@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        <link rel="stylesheet" href="css/uploads.css">
+        <title>Finly - Upload Statement</title>
+    </head>
+    <body>
+        
+        <aside class="sidebar collapsed">
+            <!--MENU SECTION-->
+            <button class="menu-btn" onclick="toggleSidebar()">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+            <nav class="nav-section">
+                <a href="homepage.html">
+                    <span class="material-symbols-outlined">dashboard</span><span>Dashboard</span></a>
+                <a href="accounts.html">
+                    <span class="material-symbols-outlined">credit_card</span><span>Accounts</span></a>
+                <a href="uploads.html">
+                    <span class="material-symbols-outlined">upload</span><span>Uploads</span></a>
+                <a href="analytics.html">
+                    <span class="material-symbols-outlined">analytics</span><span>Analytics</span></a>
+                <a href="signIn.html">
+                    <span class="material-symbols-outlined">logout</span><span>Logout</span></a>
+            </nav>
+        </aside>
+        
+        <div class="main-content">
+            <h2>Upload a bank statement</h2>
+            <p>Accepted formats: PDF or CSV.</p>
+        <main>
+            <section id="upload-section">
+
+                <form action="upload.php" method="post" enctype="multipart/form-data">
+
+                    <label for="account_id">Which account is this for?</label>
+                    <!-- PLACEHOLDER: hardcoded options for now. Once PHP exists, this
+                         should be generated dynamically from the user's real accounts
+                         in the database (looping through their rows from the `accounts` table). -->
+                    <select id="account_id" name="account_id" required>
+                        <option value="">-- Select an account --</option>
+                        <option value="1">Checking - FNB</option>
+                        <option value="2">Credit Card - Discovery</option>
+                    </select>
+
+                    <label for="statement_file">Statement file:</label>
+                    <input type="file" id="statement_file" name="statement_file" accept=".pdf,.csv" required>
+
+                    <button type="submit">Upload</button>
+                </form>
+            </section>
+        </main>
+            <h2>Your current uploads</h2>
+            <p>&copy; 2026 Finly</p>
+
+        </div>
+        <script>
+            function toggleSidebar() {
+                document
+                    .querySelector(".sidebar")
+                    .classList
+                    .toggle("collapsed");
+            }
+        </script>
+    </body>
+</html>
