@@ -135,7 +135,7 @@
       <p>You have successfully signed out of your account.</p>
 
       <div class="btn-section">
-        <a href="signIn.html" class="btn">Log in again</a>
+        <a href="signin.php" class="btn">Log in again</a>
         <a href="landingpage.html" class="btn btn-secondary">Home</a>
       </div>
     </div>

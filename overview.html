@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+        
+        <link rel="stylesheet" href="css/overview.css">
+        
+        <title>Finly - Dashboard</title>
+    </head>
+    <body>
+
+        <aside class="sidebar collapsed">
+            <!--MENU SECTION-->
+            <button class="menu-btn" onclick="toggleSidebar()">
+                <span class="material-symbols-outlined">menu</span>
+            </button>
+
+            <nav class="nav-section">
+                
+                <a href="overview.html">
+                    <span class="material-symbols-outlined">dashboard</span><span>Overview</span></a>
+                <a href="uploads.html">
+                    <span class="material-symbols-outlined">upload</span><span>Upload Statement</span></a>
+            <a href="analytics.html">
+                    <span class="material-symbols-outlined">analytics</span><span>Review Transactions</span></a>
+                <a href="accounts.html">
+                    <span class="material-symbols-outlined">credit_card</span><span>Accounts</span></a>
+                <a href="finlychat.html">
+                    <span class="material-symbols-outlined">chat</span><span>Ask Finly</span>
+                </a>
+                <a href="logout.php">
+                    <span class="material-symbols-outlined">logout</span><span>Logout</span></a>
+            </nav>
+        </aside>
+        <div class="main-content">
+           <header>
+                <div class="logo">finly<span class="logo-dot"></span></div>
+                <div class="user-details">
+                    <p class="intials">MM</p>
+                    <p class="name">Mufunwa Mbulaheni</p>
+                </div>
+           </header>
+
+           <main>
+                <div class="welcome-section">
+
+                    <div class="welcome-text">
+                        <p class="date">SATURDAY, DECEMBER 12, 2026</p>
+
+                        <h2>Good morning, Mufunwa.</h2>
+
+                        <p class="subtitle">
+                            A little clarity goes a long way. Here's your money at a glance.
+                        </p>
+                    </div>
+
+                    <div class="add-stm">
+                        <button>
+                            Upload statement
+                            <span class="material-symbols-outlined">arrow_forward</span>
+                        </button>
+                    </div>
+
+                </div>
+                        </main>
+
+        </div>
+        <script>
+            function toggleSidebar() {
+                document
+                    .querySelector(".sidebar")
+                    .classList
+                    .toggle("collapsed");
+            }
+        </script>
+    </body>
+</html>
